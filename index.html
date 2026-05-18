@@ -1732,14 +1732,14 @@
           <p class="section-label">Book the consultation</p>
           <h2 class="section-heading" id="book-title">Begin with a private hair assessment.</h2>
           <p class="section-intro">Tell us what you want your hair to feel like, how you wear it, and whether you need event-ready rentals, sewn-in wefts, or maintenance support. Borrowed Beauty will follow up with next steps, availability, and consultation details.</p>
-          <p><a class="text-link" href="mailto:hello@borrowedbeautyhair.co">hello@borrowedbeautyhair.co</a></p>
+          <p><a class="text-link" href="mailto:hello@borrowedbeautyhair.com">hello@borrowedbeautyhair.com</a></p>
           <div class="booking-note" aria-label="Photo guidance">
             <span>Front, back, sides, current ends, and inspiration images help guide the recommendation.</span>
             <span>Rental and sewn-in options are reviewed before booking.</span>
           </div>
         </div>
         <div class="booking-card">
-          <form id="consultation-form" aria-label="Hair extension consultation request" action="mailto:hello@borrowedbeautyhair.co" method="post" enctype="text/plain" novalidate>
+          <form id="consultation-form" aria-label="Hair extension consultation request" action="mailto:hello@borrowedbeautyhair.com" method="post" enctype="text/plain" novalidate>
             <div class="field">
               <label for="name">Full name</label>
               <input id="name" name="name" type="text" autocomplete="name" required />
@@ -1795,7 +1795,7 @@
             </div>
             <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
             <!-- Connect this consultation request to HighLevel once Nate provides final form or workflow details. -->
-            <p class="form-note">Your request will open a pre-filled email so Borrowed Beauty can follow up. If your email app does not open, send these details to <a href="mailto:hello@borrowedbeautyhair.co">hello@borrowedbeautyhair.co</a>.</p>
+            <p class="form-note">Your request will open a pre-filled email so Borrowed Beauty can follow up. If your email app does not open, send these details to <a href="mailto:hello@borrowedbeautyhair.com">hello@borrowedbeautyhair.com</a>.</p>
           </form>
         </div>
       </section>
@@ -1904,9 +1904,9 @@
           'Photo reminder: front, side, back, ends, and inspiration photos help guide the recommendation.',
         ].join('\n');
 
-        const mailto = `mailto:hello@borrowedbeautyhair.co?subject=${encodeURIComponent('Borrowed Beauty consultation request')}&body=${encodeURIComponent(body)}`;
+        const mailto = `mailto:hello@borrowedbeautyhair.com?subject=${encodeURIComponent('Borrowed Beauty consultation request')}&body=${encodeURIComponent(body)}`;
         window.location.href = mailto;
-        formMessage.innerHTML = 'Your email app should open with the consultation request. If it does not, email <a href="mailto:hello@borrowedbeautyhair.co">hello@borrowedbeautyhair.co</a> and include your name, contact info, hair goals, current hair condition, timeline, and photo notes.';
+        formMessage.innerHTML = 'Your email app should open with the consultation request. If it does not, email <a href="mailto:hello@borrowedbeautyhair.com">hello@borrowedbeautyhair.com</a> and include your name, contact info, hair goals, current hair condition, timeline, and photo notes.';
         formMessage.classList.add('is-visible');
       });
     }
